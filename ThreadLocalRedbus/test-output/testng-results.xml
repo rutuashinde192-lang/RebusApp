@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-12-24T20:05:53 IST" name="Suite" finished-at="2024-12-24T20:06:47 IST" duration-ms="53692">
+    <groups>
+    </groups>
+    <test started-at="2024-12-24T20:05:53 IST" name="Test3" finished-at="2024-12-24T20:06:40 IST" duration-ms="46461">
+      <class name="TestLayer.RedbusSerchFuntionalityTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:TestLayer.RedbusSerchFuntionalityTest@408d971b]" started-at="2024-12-24T20:05:53 IST" name="setup" finished-at="2024-12-24T20:06:09 IST" duration-ms="16080" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[incognito]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="redbussrchtesting(java.lang.String,java.lang.String)[pri:1, instance:TestLayer.RedbusSerchFuntionalityTest@408d971b]" started-at="2024-12-24T20:06:10 IST" name="redbussrchtesting" finished-at="2024-12-24T20:06:27 IST" duration-ms="17334" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[hydrabad]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[goa]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- redbussrchtesting -->
+        <test-method is-config="true" signature="terminateBrowser()[pri:0, instance:TestLayer.RedbusSerchFuntionalityTest@408d971b]" started-at="2024-12-24T20:06:27 IST" name="terminateBrowser" finished-at="2024-12-24T20:06:40 IST" duration-ms="12979" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- terminateBrowser -->
+      </class> <!-- TestLayer.RedbusSerchFuntionalityTest -->
+    </test> <!-- Test3 -->
+    <test started-at="2024-12-24T20:05:53 IST" name="Test1" finished-at="2024-12-24T20:06:44 IST" duration-ms="50526">
+      <class name="TestLayer.RedbusSerchFuntionalityTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:TestLayer.RedbusSerchFuntionalityTest@35d019a3]" started-at="2024-12-24T20:05:53 IST" name="setup" finished-at="2024-12-24T20:06:27 IST" duration-ms="33923" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="redbussrchtesting(java.lang.String,java.lang.String)[pri:1, instance:TestLayer.RedbusSerchFuntionalityTest@35d019a3]" started-at="2024-12-24T20:06:27 IST" name="redbussrchtesting" finished-at="2024-12-24T20:06:43 IST" duration-ms="15898" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Delhi]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[mumbai]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- redbussrchtesting -->
+        <test-method is-config="true" signature="terminateBrowser()[pri:0, instance:TestLayer.RedbusSerchFuntionalityTest@35d019a3]" started-at="2024-12-24T20:06:43 IST" name="terminateBrowser" finished-at="2024-12-24T20:06:44 IST" duration-ms="687" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- terminateBrowser -->
+      </class> <!-- TestLayer.RedbusSerchFuntionalityTest -->
+    </test> <!-- Test1 -->
+    <test started-at="2024-12-24T20:05:53 IST" name="Test2" finished-at="2024-12-24T20:06:47 IST" duration-ms="53692">
+      <class name="TestLayer.RedbusSerchFuntionalityTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:TestLayer.RedbusSerchFuntionalityTest@776aec5c]" started-at="2024-12-24T20:05:53 IST" name="setup" finished-at="2024-12-24T20:06:28 IST" duration-ms="34972" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="redbussrchtesting(java.lang.String,java.lang.String)[pri:1, instance:TestLayer.RedbusSerchFuntionalityTest@776aec5c]" started-at="2024-12-24T20:06:28 IST" name="redbussrchtesting" finished-at="2024-12-24T20:06:47 IST" duration-ms="18290" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[pune]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[mumbai]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- redbussrchtesting -->
+        <test-method is-config="true" signature="terminateBrowser()[pri:0, instance:TestLayer.RedbusSerchFuntionalityTest@776aec5c]" started-at="2024-12-24T20:06:47 IST" name="terminateBrowser" finished-at="2024-12-24T20:06:47 IST" duration-ms="413" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- terminateBrowser -->
+      </class> <!-- TestLayer.RedbusSerchFuntionalityTest -->
+    </test> <!-- Test2 -->
+  </suite> <!-- Suite -->
+</testng-results>
